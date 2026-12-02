@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moreno — украшения</title>
+<meta name="description" content="Кольца, серьги, колье, браслеты, подвески и хэнд-чейны из серебра 925 с фианитами. Коллекция «Бабочки», обручальные кольца и подбор размера.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Prata&display=swap">
+<style>
+/* Тёплая слоновая кость, изумруд и золото — в тон фотографиям */
+:root{
+  --bg:#F7F3EE;
+  --paper:#FFFFFF;
+  --stone:#EDE6DC;
+  --ink:#1A1714;
+  --muted:#6B625A;
+  --line:#E2DAD0;
+  --emerald:#0E4A42;
+  --emerald-deep:#082F2A;
+  --gold:#B08442;
+  --champagne:#EFE5D0;
+  --sale:#8F2B2B;
+  --display:'Prata',Georgia,'Times New Roman',serif;
+  --body:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --gutter:max(16px,4vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--emerald);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.12}
+h2{font-size:clamp(30px,3.8vw,48px)}
+p{margin:0}
+.wrap{max-width:1360px;margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
+.section{padding-top:clamp(56px,8vw,104px)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.section-head{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:flex-end;justify-content:space-between;margin-bottom:28px}
+.section-head > div{display:flex;flex-direction:column;gap:10px}
+.more{font-size:15px;border-bottom:1px solid currentColor;padding-bottom:2px;transition:color .2s;background:none;border-top:0;border-left:0;border-right:0;cursor:pointer}
+.more:hover{color:var(--emerald)}
+.btn{display:inline-block;padding:15px 34px;border:1px solid var(--ink);font-size:15px;letter-spacing:.03em;cursor:pointer;background:transparent;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--ink);color:#fff}
+.btn-primary{background:var(--emerald);border-color:var(--emerald);color:#fff}
+.btn-primary:hover{background:var(--emerald-deep);border-color:var(--emerald-deep)}
+
+/* Служебная строка и шапка */
+.topbar{background:var(--emerald-deep);color:#B7CFCA;font-size:13px;letter-spacing:.04em}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between;padding-top:9px;padding-bottom:9px}
+.header{background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.header-row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.mainnav{display:flex;flex-wrap:wrap;gap:6px 28px;font-size:15px}
+.mainnav a{padding:6px 0;border-bottom:1px solid transparent}
+.mainnav a:hover{border-color:var(--ink)}
+.mainnav .sale{color:var(--sale)}
+.logo{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--display);font-size:26px;letter-spacing:.26em;padding-left:.26em}
+.logo svg{width:22px;height:22px;flex:none;color:var(--gold)}
+.tools{display:flex;align-items:center;gap:6px;justify-content:flex-end}
+.search{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:0 4px;height:40px;min-width:0}
+.search input{border:0;background:transparent;width:clamp(90px,12vw,190px);height:100%;outline:none}
+.search:focus-within{border-color:var(--ink)}
+.icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:0;background:none;cursor:pointer}
+.icon-btn svg{width:22px;height:22px}
+.count{position:absolute;top:3px;right:1px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--emerald);color:#fff;font-size:11px;line-height:17px;text-align:center}
+.count[hidden]{display:none}
+.catnav{border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.catnav ul{display:flex;justify-content:center;gap:4px 34px;list-style:none;margin:0 auto;padding:0 var(--gutter);white-space:nowrap}
+.catnav a{display:block;padding:11px 0;font-size:14px;color:var(--muted);letter-spacing:.02em;border-bottom:1px solid transparent}
+.catnav a:hover,.catnav a[aria-current="true"]{color:var(--ink);border-color:var(--ink)}
+@media (max-width:860px){
+  .header-row{grid-template-columns:minmax(0,1fr) auto}
+  .logo{grid-column:1;grid-row:1;justify-content:flex-start;padding-left:0;font-size:21px;letter-spacing:.18em}
+  .search input{width:72px}
+  .tools{grid-column:2;grid-row:1}
+  .mainnav{grid-column:1/-1;grid-row:2;gap:4px 20px;font-size:14px}
+  .catnav ul{justify-content:flex-start}
+}
+
+/* Баннеры */
+.hero{position:relative;overflow:hidden;--dot:var(--ink)}
+.hero[data-tone="dark"]{--dot:#fff}
+.slides{display:flex;transition:transform .8s cubic-bezier(.6,.05,.2,1)}
+.slide{flex:0 0 100%;min-width:0}
+.s1{background:radial-gradient(120% 90% at 78% 40%,#FFFDF9 0%,#F1EADF 60%,#E6DCCD 100%)}
+.s2{background:radial-gradient(100% 90% at 75% 45%,#146F62 0%,var(--emerald) 45%,var(--emerald-deep) 100%);color:#fff}
+.s3{background:radial-gradient(110% 90% at 75% 45%,#FBF5E8 0%,var(--champagne) 65%,#E2D3B3 100%)}
+.slide-in{display:flex;flex-wrap:wrap;gap:36px 56px;align-items:center;min-height:min(680px,90vh);padding-top:48px;padding-bottom:88px}
+.slide-text{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.slide-text h1{font-size:clamp(42px,6.4vw,90px);line-height:1;letter-spacing:-.01em;text-wrap:balance}
+.slide-text p{max-width:25em;font-size:19px;color:var(--muted);font-weight:300}
+.s2 .eyebrow{color:#D9BE8A}
+.s2 .slide-text p{color:#C4DAD5}
+.s2 .btn-primary{background:#fff;color:var(--emerald-deep);border-color:#fff}
+.s2 .btn-primary:hover{background:var(--champagne);border-color:var(--champagne)}
+.slide-art{position:relative;flex:1 1 340px;min-width:0;display:flex;justify-content:center;align-items:center;max-width:500px;margin-left:auto;margin-right:auto}
+.arch{position:relative;width:min(100%,420px);aspect-ratio:4/5}
+.arch::before{content:"";position:absolute;inset:-14px;border:1px solid currentColor;opacity:.22;border-radius:999px 999px 0 0;pointer-events:none}
+.arch img{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 0 0;box-shadow:0 30px 60px -30px rgba(40,28,15,.45)}
+.arch .tag{position:absolute;left:-22px;bottom:34px;background:var(--paper);color:var(--ink);padding:12px 18px;font-size:14px;box-shadow:0 12px 30px -14px rgba(0,0,0,.35);display:flex;flex-direction:column;gap:2px;cursor:pointer;border:0;text-align:left}
+.arch .tag b{font-family:var(--display);font-weight:400;font-size:18px}
+.hero-ctrl{position:absolute;left:0;right:0;bottom:26px;display:flex;justify-content:center;gap:12px}
+.dot{width:34px;height:2px;border:0;background:var(--dot);opacity:.28;padding:12px 0;background-clip:content-box;cursor:pointer;transition:opacity .3s}
+.dot[aria-current="true"]{opacity:1}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(17,22,26,.2);background:rgba(255,255,255,.75);color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.arrow:hover{background:#fff}
+.arrow.prev{left:max(10px,1.6vw)}
+.arrow.next{right:max(10px,1.6vw)}
+.arrow svg{width:18px;height:18px}
+
+/* Преимущества */
+.perks{background:var(--paper);border-bottom:1px solid var(--line)}
+.perks ul{list-style:none;margin:0 auto;padding:0 var(--gutter);max-width:1360px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.perks li{display:flex;gap:14px;align-items:center;padding:24px 20px 24px 0}
+.perks svg{width:30px;height:30px;flex:none;fill:none;stroke:var(--emerald);stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
+.perks b{display:block;font-weight:500;font-size:15px}
+.perks span{display:block;font-size:14px;color:var(--muted)}
+
+/* Категории — круглые фото */
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:24px 16px}
+.cat{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.cat-img{width:100%;max-width:170px;aspect-ratio:1/1;border-radius:50%;overflow:hidden;border:1px solid var(--line);padding:5px;background:var(--paper);transition:border-color .3s}
+.cat-img img{width:100%;height:100%;object-fit:cover;border-radius:50%;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.cat:hover .cat-img{border-color:var(--gold)}
+.cat:hover .cat-img img{transform:scale(1.07)}
+.cat span{font-size:15px}
+.cat small{display:block;font-size:13px;color:var(--muted)}
+
+/* Фильтр по металлу */
+.metals{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.metal{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:transparent;padding:8px 16px;font-size:14px;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.metal:hover{border-color:var(--ink)}
+.metal[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.metal i{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.15)}
+.i-gold{background:linear-gradient(135deg,#F6E6B8,#B8893F)}
+.i-silver{background:linear-gradient(135deg,#FFFFFF,#8E979C)}
+
+/* Карточки */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:44px 24px}
+.card{display:flex;flex-direction:column;gap:14px;min-width:0}
+.thumb{position:relative}
+.ph{aspect-ratio:4/5;background:var(--stone);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.06)}
+.badge{position:absolute;left:12px;top:12px;background:var(--paper);font-size:12px;letter-spacing:.04em;padding:4px 11px}
+.badge.sale{background:var(--sale);color:#fff}
+.fav{position:absolute;right:6px;top:6px;width:42px;height:42px;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.fav svg{width:22px;height:22px;fill:rgba(255,255,255,.35);stroke:#fff;stroke-width:1.5;filter:drop-shadow(0 1px 2px rgba(0,0,0,.4));transition:fill .2s,stroke .2s}
+.fav[aria-pressed="true"] svg{fill:var(--emerald);stroke:#fff}
+.quick-btn{position:absolute;left:12px;right:12px;bottom:12px;padding:11px;background:rgba(255,255,255,.96);border:0;font-size:14px;cursor:pointer;color:var(--ink);transition:opacity .25s,transform .25s}
+.quick-btn:hover{background:var(--ink);color:#fff}
+@media (hover:hover){
+  .quick-btn{opacity:0;transform:translateY(8px)}
+  .card:hover .quick-btn,.quick-btn:focus-visible{opacity:1;transform:none}
+}
+.card-name{font-family:var(--display);font-size:20px}
+.card-spec{font-size:14px;color:var(--muted)}
+.prices{display:flex;gap:10px;align-items:baseline;font-size:17px;font-variant-numeric:tabular-nums}
+.prices .now.sale{color:var(--sale)}
+.old{color:var(--muted);text-decoration:line-through;font-size:14px}
+.empty{grid-column:1/-1;color:var(--muted);padding:24px 0}
+.show-more{display:flex;justify-content:center;margin-top:44px}
+
+/* Коллекция на тёмном */
+.collection{background:var(--emerald-deep);color:#fff;--muted:#9FBFB8}
+.collection .ph{background:#0F4A43}
+.collection .badge{background:#fff;color:var(--ink)}
+.collection-in{padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(56px,7vw,96px);display:flex;flex-wrap:wrap;gap:40px 56px}
+.collection-lead{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:22px;align-items:flex-start;justify-content:center}
+.collection-lead .eyebrow{color:#D9BE8A}
+.collection-lead h2{font-size:clamp(52px,7vw,104px);line-height:.95}
+.collection-lead p{max-width:22em;color:#B7D2CC;font-weight:300;font-size:18px}
+.collection-lead .btn{border-color:#fff;color:#fff}
+.collection-lead .btn:hover{background:#fff;color:var(--emerald-deep)}
+.collection .grid{flex:3 1 620px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+
+/* Образы */
+.looks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.look{position:relative;overflow:hidden;border:0;padding:0;cursor:pointer;background:var(--stone);aspect-ratio:4/5;color:#fff;text-align:left}
+.look:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.look img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.look:hover img{transform:scale(1.05)}
+.look span{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(20,14,8,.7));font-size:14px;line-height:1.35}
+.look span b{display:block;font-family:var(--display);font-weight:400;font-size:18px}
+@media (max-width:900px){.looks{grid-template-columns:repeat(2,1fr)}.look:nth-child(1){grid-column:span 2;grid-row:auto;aspect-ratio:4/5}}
+
+/* Металл и камни */
+.assay{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.assay-card{background:var(--paper);border:1px solid var(--line);padding:32px;display:flex;flex-direction:column;gap:14px}
+.assay-num{font-family:var(--display);font-size:60px;line-height:1}
+.assay-name{font-size:14px;color:var(--muted);letter-spacing:.08em}
+.bar{height:6px;background:var(--stone);position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;display:block}
+.bar-gold i{background:linear-gradient(90deg,#F2DCA1,#B8893F)}
+.bar-silver i{background:linear-gradient(90deg,#FFFFFF,#8E979C)}
+.bar-gem i{background:linear-gradient(90deg,#FFFFFF,#C6E3F3,#7CB3D8)}
+.assay-pct{font-size:14px;font-variant-numeric:tabular-nums}
+.assay-card p{color:var(--muted);font-size:15px}
+.assay-note{margin-top:22px;color:var(--muted);font-size:15px;max-width:44em}
+
+/* Размер кольца */
+.sizer{display:flex;flex-wrap:wrap;gap:36px 72px;align-items:flex-start}
+.sizer-lead{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.sizer-lead p{color:var(--muted);max-width:30em}
+.sizer-box{flex:1 1 360px;min-width:0;background:var(--paper);border:1px solid var(--line);padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:20px}
+.sizer-box label{font-size:14px;color:var(--muted)}
+.sizer-row{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.sizer-val{font-family:var(--display);font-size:56px;line-height:1}
+.sizer-val small{font-family:var(--body);font-size:15px;color:var(--muted);margin-left:8px}
+input[type=range]{width:100%;accent-color:var(--emerald)}
+.sizer-mm{font-size:22px;font-variant-numeric:tabular-nums}
+.sizes{display:flex;flex-wrap:wrap;gap:8px}
+.size{border:1px solid var(--line);padding:6px 12px;font-size:14px;font-variant-numeric:tabular-nums;color:var(--muted)}
+.size.on{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* Свадьба */
+.promo{background:linear-gradient(120deg,var(--champagne),#F7F0E0 55%,var(--champagne))}
+.promo .wrap{display:flex;flex-wrap:wrap;gap:36px 72px;align-items:center;padding-top:clamp(44px,6vw,72px);padding-bottom:clamp(44px,6vw,72px)}
+.promo-art{flex:0 1 380px;min-width:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.promo-art img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.promo-art img:last-child{margin-top:40px}
+.promo-text{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.promo-text p{max-width:30em;color:#5B5444}
+.code{display:inline-block;border:1px dashed var(--gold);padding:2px 10px;font-weight:500;letter-spacing:.08em;color:var(--ink)}
+
+/* Акции */
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.offer{background:var(--paper);border:1px solid var(--line);display:flex;min-height:220px;overflow:hidden}
+.offer img{width:38%;object-fit:cover;flex:none}
+.offer div{padding:30px;display:flex;flex-direction:column;gap:12px;justify-content:flex-end}
+.offer h3{font-size:26px}
+.offer p{color:var(--muted)}
+
+/* О магазине */
+.about{display:flex;flex-wrap:wrap;gap:40px 72px}
+.about-text{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.about-text p{color:var(--muted);max-width:34em}
+.facts{flex:1 1 360px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:28px;list-style:none;margin:0;padding:0}
+.fact{border-top:1px solid var(--ink);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.fact b{font-family:var(--display);font-weight:400;font-size:26px}
+.fact span{font-size:15px;color:var(--muted)}
+
+/* Окно изделия */
+dialog{border:0;padding:0;background:var(--paper);color:var(--ink);width:min(920px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:auto}
+dialog::backdrop{background:rgba(8,47,42,.55);backdrop-filter:blur(3px)}
+.q-close{position:absolute;right:10px;top:10px;z-index:2;width:44px;height:44px;border:0;background:rgba(255,255,255,.9);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.q-close svg{width:20px;height:20px}
+.q-body{display:flex;flex-wrap:wrap}
+.q-ph{flex:1 1 340px;min-width:0;aspect-ratio:4/5}
+.q-info{flex:1 1 340px;min-width:0;padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;gap:18px;justify-content:center}
+.q-info h3{font-size:36px}
+.q-info .desc{color:var(--muted)}
+.q-info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 24px;font-size:15px}
+.q-info dt{color:var(--muted)}
+.q-info dd{margin:0}
+.q-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* Подвал */
+.footer{margin-top:clamp(56px,8vw,104px);background:var(--ink);color:#EDEFEF}
+.footer .wrap{padding-top:64px;padding-bottom:30px;display:flex;flex-direction:column;gap:48px}
+.footer-top{display:flex;flex-wrap:wrap;gap:40px 64px;justify-content:space-between}
+.sub{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.sub h2{font-size:30px}
+.sub p{color:#A9A39C;max-width:26em}
+.sub form{display:flex;flex-wrap:wrap;gap:10px}
+.sub input[type=email]{flex:1 1 200px;min-width:0;height:48px;padding:0 14px;border:1px solid #4A4540;background:transparent;color:#fff}
+.sub input[type=email]::placeholder{color:#8F8881}
+.sub .btn{border-color:#fff;color:#fff;height:48px;padding-top:0;padding-bottom:0}
+.sub .btn:hover{background:#fff;color:var(--ink)}
+.consent{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:#A9A39C;width:100%}
+.consent input{margin-top:3px}
+.thanks{font-size:15px;color:#BFE3DC}
+.cols{flex:2 1 520px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:28px}
+.cols h3{font-family:var(--body);font-size:14px;font-weight:500;letter-spacing:.06em;margin-bottom:14px;color:#fff}
+.cols ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;font-size:15px;color:#A9A39C}
+.cols a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #3A3531;padding-top:22px;display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;font-size:13px;color:#8F8881}
+.footer .logo{font-size:18px;color:#fff;padding-left:0}
+
+@media (max-width:720px){
+  .arrow{display:none}
+  .slide-in{padding-top:28px;padding-bottom:72px;gap:28px}
+  .slide-art{order:-1;max-width:300px}
+  .arch .tag{left:-8px;bottom:20px}
+  .slide-text p{font-size:17px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 12px}
+  .card-name{font-size:17px}
+  .card-spec{font-size:13px}
+  .prices{font-size:15px}
+  .collection .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .offer img{width:34%}
+  .offer div{padding:22px}
+  .perks ul{grid-template-columns:1fr 1fr;gap:0 12px}
+  .perks li{flex-direction:column;align-items:flex-start;gap:8px;padding:18px 0}
+  .cats{grid-template-columns:repeat(3,1fr);gap:18px 10px}
+  .cat span{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-mark" viewBox="0 0 24 24"><path d="M6 4h12l4 6-10 11L2 10z M2 10h20 M9 4l-2 6 5 11 5-11-2-6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+  </defs>
+</svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Махачкала · Доставка по России · Бесплатно от 10 000 ₽</span>
+    <span><a href="tel:+79964208828">8 996 420-88-28</a></span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap header-row">
+    <nav class="mainnav" aria-label="Основное меню">
+      <a href="#catalog" data-cat="all">Каталог</a>
+      <a href="#collection">Бабочки</a>
+      <a href="#wedding">Помолвка</a>
+      <a class="sale" href="#offers">Скидки</a>
+    </nav>
+    <a class="logo" href="#top" aria-label="Moreno, на главную"><svg aria-hidden="true"><use href="#i-mark"/></svg>MORENO</a>
+    <div class="tools">
+      <label class="search">
+        <span style="position:absolute;left:-9999px">Поиск по каталогу</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="search" type="search" placeholder="Поиск" autocomplete="off">
+      </label>
+      <button class="icon-btn" type="button" id="favBtn" aria-label="Избранное">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><use href="#i-heart"/></svg>
+        <span class="count" id="favCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+  <nav class="catnav" aria-label="Категории">
+    <ul id="catnav">
+      <li><a href="#catalog" data-cat="all">Все украшения</a></li>
+      <li><a href="#catalog" data-cat="ring">Кольца</a></li>
+      <li><a href="#catalog" data-cat="earring">Серьги</a></li>
+      <li><a href="#catalog" data-cat="necklace">Колье</a></li>
+      <li><a href="#catalog" data-cat="pendant">Подвески</a></li>
+      <li><a href="#catalog" data-cat="bracelet">Браслеты</a></li>
+      <li><a href="#catalog" data-cat="hand">Хэнд-чейны</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero" aria-roledescription="карусель" aria-label="Актуально в этом сезоне">
+    <div class="slides" id="slides">
+
+      <div class="slide s1" data-tone="light">
+        <div class="wrap slide-in">
+          <div class="slide-text">
+            <span class="eyebrow">Новая коллекция</span>
+            <h1>Свет, пойманный в огранку</h1>
+            <p>Кольца, браслеты и колье из серебра 925 с сияющими фианитами. Носите по одному или собирайте в сеты.</p>
+            <a class="btn btn-primary" href="#catalog" data-cat="all">Смотреть каталог</a>
+          </div>
+          <div class="slide-art">
+            <div class="arch">
+              <img src="images/hero-1.jpg" alt="Кольцо с жёлтым камнем и браслеты-дорожки на руках">
+              <button class="tag" type="button" data-quick="r-citrine"><span>Кольцо «Цитрин»</span><b>8 900 ₽</b></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide s2" data-tone="dark">
+        <div class="wrap slide-in">
+          <div class="slide-text">
+            <span class="eyebrow">Помолвка и свадьба</span>
+            <h1>Кольцо для самого важного «да»</h1>
+            <p>Классические помолвочные кольца с крупным камнем. Подберём размер и упакуем так, чтобы сюрприз удался.</p>
+            <a class="btn btn-primary" href="#wedding">Выбрать кольцо</a>
+          </div>
+          <div class="slide-art">
+            <div class="arch">
+              <img src="images/hero-2.jpg" alt="Помолвочное кольцо и колье с бабочкой" loading="lazy">
+              <button class="tag" type="button" data-quick="r-halo"><span>Кольцо «Сияние»</span><b>8 900 ₽</b></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide s3" data-tone="light">
+        <div class="wrap slide-in">
+          <div class="slide-text">
+            <span class="eyebrow">Коллекция</span>
+            <h1>Бабочки, которые заметят</h1>
+            <p>Серьги, колье и браслеты с бабочками в паве из фианитов. Лёгкие, на каждый день и на вечер.</p>
+            <a class="btn btn-primary" href="#collection">Смотреть коллекцию</a>
+          </div>
+          <div class="slide-art">
+            <div class="arch">
+              <img src="images/hero-3.jpg" alt="Серьги и колье с бабочками" loading="lazy">
+              <button class="tag" type="button" data-quick="e-butterfly"><span>Серьги «Флёр»</span><b>7 500 ₽</b></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <button class="arrow prev" id="prev" type="button" aria-label="Предыдущий баннер"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="arrow next" id="next" type="button" aria-label="Следующий баннер"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="hero-ctrl" id="dots"></div>
+  </section>
+
+  <section class="perks" aria-label="Преимущества">
+    <ul>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3z M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg><div><b>Доставка по России</b><span>Бесплатно от 10 000 ₽</span></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Серебро 925</b><span>Проба на каждом изделии</span></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12l3 5-9 11L3 9z M3 9h18 M9 4l-2 5 5 11 5-11-2-5"/></svg><div><b>Сияющие фианиты</b><span>Огранки груша, маркиз, овал</span></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11"/><path d="M12 9v11M3 9h18M12 9c-3 0-5-1-5-3s3-2 5 3c2-5 5-5 5-3s-2 3-5 3"/></svg><div><b>Подарочная упаковка</b><span>К каждому заказу</span></div></li>
+    </ul>
+  </section>
+
+  <section class="section" style="padding-top:clamp(40px,5vw,72px)">
+    <div class="wrap">
+      <div class="cats" id="cats"></div>
+    </div>
+  </section>
+
+  <section class="section" id="catalog">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="eyebrow" id="catalogEyebrow">Каталог</span><h2 id="catalogTitle">Новинки</h2></div>
+        <a class="more" href="#catalog" data-cat="all">Весь каталог</a>
+      </div>
+      <div class="metals" id="metals" role="group" aria-label="Металл"></div>
+      <div class="grid" id="grid"></div>
+      <div class="show-more" id="showMoreWrap" hidden><button class="btn" type="button" id="showMore">Показать все</button></div>
+    </div>
+  </section>
+
+  <section class="section" id="collection">
+    <div class="collection">
+      <div class="wrap collection-in">
+        <div class="collection-lead">
+          <span class="eyebrow">Коллекция</span>
+          <h2>Бабочки</h2>
+          <p>Крылья в паве из мелких фианитов и камни огранки маркиз. Серьги, колье и браслеты легко сочетать между собой.</p>
+          <a class="btn" href="#catalog" data-q="бабоч">Вся коллекция</a>
+        </div>
+        <div class="grid" id="gridCollection"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="looks">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="eyebrow">Вдохновение</span><h2>Как это носят</h2></div>
+        <span style="color:var(--muted);font-size:15px">Нажмите на образ, чтобы посмотреть украшение</span>
+      </div>
+      <div class="looks" id="lookGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="wedding">
+    <div class="promo">
+      <div class="wrap">
+        <div class="promo-art">
+          <img src="images/r-halo.jpg" alt="Помолвочное кольцо «Сияние»" loading="lazy">
+          <img src="images/r-set.jpg" alt="Сет колец «Груша»" loading="lazy">
+        </div>
+        <div class="promo-text">
+          <span class="eyebrow">Помолвка и свадьба</span>
+          <h2>Кольца для помолвки</h2>
+          <p>Скидка 10% на помолвочное кольцо или пару колец по промокоду <span class="code">LOVE10</span>. Напишите нам, и мы подберём размер и упакуем в бархатную коробочку.</p>
+          <a class="btn btn-primary" href="#catalog" data-cat="ring">Смотреть кольца</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="offers">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Выгодно</span><h2>Скидки и акции</h2></div></div>
+      <div class="offers">
+        <div class="offer"><img src="images/b-tennis.jpg" alt="" loading="lazy"><div><h3>До −20% на избранное</h3><p>Теннисный браслет «Маркиз», серьги «Голубая бабочка» и кольцо «Капля в ореоле».</p><a class="more" style="align-self:flex-start" href="#catalog" data-sale="1">Смотреть со скидкой</a></div></div>
+        <div class="offer"><img src="images/hand-laguna.jpg" alt="" loading="lazy"><div><h3>Подарок к заказу от 15&nbsp;000&nbsp;₽</h3><p>Серьги «Капли» в подарок и чехол для хранения украшений.</p><a class="more" style="align-self:flex-start" href="#catalog" data-cat="all">Смотреть каталог</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="assay">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Покупателям</span><h2>Металл и камни</h2></div></div>
+      <div class="assay">
+        <div class="assay-card">
+          <div class="assay-num">925</div>
+          <div class="assay-name">СЕРЕБРО</div>
+          <div class="bar bar-silver"><i style="width:92.5%"></i></div>
+          <div class="assay-pct">92,5% чистого серебра</div>
+          <p>Основа всех украшений. Прочное, гипоаллергенное и с ярким холодным блеском.</p>
+        </div>
+        <div class="assay-card">
+          <div class="assay-num">Au</div>
+          <div class="assay-name">ПОЗОЛОТА</div>
+          <div class="bar bar-gold"><i style="width:100%"></i></div>
+          <div class="assay-pct">Слой золота поверх серебра</div>
+          <p>Тёплый цвет жёлтого золота по цене серебра. Снимайте украшение перед душем и спортом, чтобы покрытие служило дольше.</p>
+        </div>
+        <div class="assay-card">
+          <div class="assay-num">CZ</div>
+          <div class="assay-name">ФИАНИТЫ</div>
+          <div class="bar bar-gem"><i style="width:100%"></i></div>
+          <div class="assay-pct">Огранки груша, маркиз, овал, изумрудная</div>
+          <p>Камни с игрой света как у бриллианта. Не тускнеют и не боятся царапин в повседневной носке.</p>
+        </div>
+      </div>
+      <p class="assay-note">Проба и вес каждого изделия указаны в его описании. Чтобы серебро дольше оставалось светлым, храните украшения в чехле отдельно друг от друга.</p>
+    </div>
+  </section>
+
+  <section class="section" id="sizer">
+    <div class="wrap sizer">
+      <div class="sizer-lead">
+        <span class="eyebrow">Подбор размера</span>
+        <h2>Какой у вас размер кольца</h2>
+        <p>Оберните палец ниткой, отметьте длину и измерьте её линейкой. Передвиньте ползунок на это число, и мы покажем российский размер. Он равен внутреннему диаметру кольца в миллиметрах.</p>
+      </div>
+      <div class="sizer-box">
+        <div class="sizer-row">
+          <div class="sizer-val" id="sizeVal">17<small>размер</small></div>
+          <div class="sizer-mm" id="sizeMm">54 мм</div>
+        </div>
+        <label for="girth">Обхват пальца, мм</label>
+        <input id="girth" type="range" min="44" max="68" step="0.5" value="54">
+        <div class="sizes" id="sizes" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div class="about-text">
+        <span class="eyebrow">О нас</span>
+        <h2>О магазине</h2>
+        <p>Moreno — это украшения из серебра 925 с фианитами, которые хочется носить каждый день. Мы отбираем модели, которые красиво сочетаются между собой: кольца в сеты, браслеты в слои, серьги и колье в пару.</p>
+        <p>Каждое украшение приходит в подарочной упаковке, а размер кольца поможем подобрать до заказа.</p>
+      </div>
+      <ul class="facts">
+        <li class="fact"><b>925</b><span>проба серебра</span></li>
+        <li class="fact"><b>30+</b><span>моделей в каталоге</span></li>
+        <li class="fact"><b>По России</b><span>доставка с упаковкой</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<dialog id="quick" aria-label="Описание изделия">
+  <button class="q-close" type="button" id="qClose" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <div class="q-body" id="qBody"></div>
+</dialog>
+
+<footer class="footer" id="contacts">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="sub">
+        <h2>Новинки и акции на почту</h2>
+        <p>Раз в месяц пишем о новых украшениях и скидках.</p>
+        <form id="subForm">
+          <input id="subEmail" type="email" placeholder="Ваш e-mail" required aria-label="Ваш e-mail">
+          <button class="btn" type="submit">Подписаться</button>
+          <label class="consent"><input id="subConsent" type="checkbox" required> Согласен на получение рассылки и обработку персональных данных</label>
+        </form>
+        <div class="thanks" id="subThanks" hidden>Спасибо! Подписка оформлена.</div>
+      </div>
+      <div class="cols">
+        <div><h3>Каталог</h3><ul><li><a href="#catalog" data-cat="ring">Кольца</a></li><li><a href="#catalog" data-cat="earring">Серьги</a></li><li><a href="#catalog" data-cat="necklace">Колье</a></li><li><a href="#catalog" data-cat="bracelet">Браслеты</a></li><li><a href="#catalog" data-cat="hand">Хэнд-чейны</a></li></ul></div>
+        <div><h3>Покупателям</h3><ul><li><a href="#contacts">Как заказать</a></li><li><a href="#contacts">Доставка и оплата</a></li><li><a href="#sizer">Размеры колец</a></li><li><a href="#assay">Металл и камни</a></li></ul></div>
+        <div><h3>Связь</h3><ul><li><a href="tel:+79964208828">8 996 420-88-28</a></li><li>[ваш e-mail]</li><li>[@ваш_аккаунт]</li><li>Махачкала</li><li>Ежедневно 10:00–20:00</li></ul></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="logo"><svg aria-hidden="true"><use href="#i-mark"/></svg>MORENO</span>
+      <span>© 2026 Moreno</span>
+      <span>[Юридическая информация: название, ИНН/ОГРН]</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var KIND = { ring:'Кольцо', earring:'Серьги', necklace:'Колье', bracelet:'Браслет', pendant:'Подвеска', hand:'Хэнд-чейн' };
+  var CAT_TITLE = { all:'Новинки', ring:'Кольца', earring:'Серьги', necklace:'Колье', bracelet:'Браслеты', pendant:'Подвески', hand:'Хэнд-чейны' };
+  var CATS = [
+    { id:'ring', label:'Кольца', img:'cat-ring' },
+    { id:'earring', label:'Серьги', img:'cat-earring' },
+    { id:'necklace', label:'Колье', img:'cat-necklace' },
+    { id:'pendant', label:'Подвески', img:'cat-pendant' },
+    { id:'bracelet', label:'Браслеты', img:'cat-bracelet' },
+    { id:'hand', label:'Хэнд-чейны', img:'cat-hand' }
+  ];
+  var METALS = [
+    { id:'all',    label:'Все',               dot:'' },
+    { id:'silver', label:'Серебро',           dot:'i-silver' },
+    { id:'gold',   label:'Позолота',          dot:'i-gold' }
+  ];
+  var METAL_LABEL = { gold:'Серебро 925, позолота', silver:'Серебро 925', two:'Серебро 925, позолота и родий' };
+
+  /* Каталог. Цена в рублях. Чтобы поменять фото, положите файл в папку images и впишите его имя в img. */
+  var PRODUCTS = [
+    { id:'r-citrine',   name:'Цитрин',            kind:'ring',     metal:'silver', stone:'Жёлтый фианит, огранка «принцесса», боковые триллионы', price:8900,  badge:'Новинка', desc:'Крупный квадратный камень медового оттенка. Главное кольцо любого образа.' },
+    { id:'hand-laguna', name:'Лагуна',            kind:'hand',     metal:'silver', stone:'Голубой фианит в ореоле, белые фианиты', price:8900, badge:'Новинка', desc:'Хэнд-чейн с овальным голубым камнем и двумя кольцами на пальцы.' },
+    { id:'e-butterfly', name:'Флёр',              kind:'earring',  metal:'silver', stone:'Паве из фианитов', price:7500, badge:'', desc:'Подвесные серьги-бабочки на английском замке. Пара к колье «Флёр».', col:1 },
+    { id:'pd-garnet',   name:'Гранат',            kind:'pendant',  metal:'gold',   stone:'Красные фианиты', price:5500, badge:'Новинка', desc:'Подвеска-гранат на тонкой цепочке. Цепочка входит в комплект.' },
+    { id:'r-halo',      name:'Сияние',            kind:'ring',     metal:'silver', stone:'Круглый фианит в ореоле, дорожка', price:8900, badge:'', desc:'Помолвочное кольцо с крупным круглым камнем в ореоле и дорожкой камней по шинке.' },
+    { id:'n-butterfly', name:'Флёр',              kind:'necklace', metal:'silver', stone:'Паве из фианитов', price:6900, badge:'', desc:'Колье с бабочкой в паве на тонкой якорной цепочке.', col:1 },
+    { id:'hand-butterfly', name:'Мотылёк',        kind:'hand',     metal:'gold',   stone:'Фианиты в кастах', price:6900, badge:'', desc:'Тонкий хэнд-чейн с маленькой бабочкой на тыльной стороне ладони.', col:1 },
+    { id:'b-knot',      name:'Узел',              kind:'bracelet', metal:'two',    stone:'Дорожки фианитов', price:9900, badge:'Новинка', desc:'Жёсткий браслет с фактурой и двумя вставками из камней.' },
+    { id:'n-kapel',     name:'Капель',            kind:'necklace', metal:'silver', stone:'Фианиты-подвески', price:7500, badge:'', desc:'Двойное колье с подвесными камнями, которые играют при каждом движении.' },
+    { id:'r-knot',      name:'Узел',              kind:'ring',     metal:'two',    stone:'Дорожка фианитов', price:6900, badge:'', desc:'Две перекрещённые шинки: гладкая позолоченная и в камнях. Пара к браслету «Узел».' },
+    { id:'e-bee',       name:'Пчёлка',            kind:'earring',  metal:'gold',   stone:'Жёлтые и белый фианиты', price:3900, badge:'', desc:'Пусеты-пчёлки с жёлтыми камнями огранки груша.' },
+    { id:'n-star',      name:'Звезда',            kind:'necklace', metal:'silver', stone:'Фианиты, огранка маркиз и паве', price:6900, badge:'', desc:'Колье с объёмной звездой в два контура и маленькой звёздочкой сбоку.' },
+    { id:'b-cuff',      name:'Капли',             kind:'bracelet', metal:'silver', stone:'Фианиты огранки груша', price:8900, badge:'', desc:'Открытый браслет с четырьмя каплями. Есть в серебре и позолоте.' },
+    { id:'r-pear',      name:'Капля',             kind:'ring',     metal:'silver', stone:'Фианит огранки груша', price:4900, badge:'', desc:'Открытое кольцо с камнем-каплей. Подходит на любой палец, носите по несколько.' },
+    { id:'e-daisy',     name:'Ромашка',           kind:'earring',  metal:'silver', stone:'Белые и жёлтый фианиты', price:3900, badge:'', desc:'Пусеты-ромашки из камней огранки маркиз.' },
+    { id:'n-marquise',  name:'Маркиза',           kind:'necklace', metal:'silver', stone:'Фианиты огранки маркиз и груша', price:7900, badge:'', desc:'Колье-бабочка из четырёх крупных камней. Хорошо смотрится в слое с длинной цепочкой.', col:1 },
+    { id:'hand-three',  name:'Три нити',          kind:'hand',     metal:'gold',   stone:'Фианиты в кастах', price:7900, badge:'', desc:'Хэнд-чейн в три ряда на запястье с камнями по всей длине.' },
+    { id:'b-moths',     name:'Мотыльки',          kind:'bracelet', metal:'gold',   stone:'Цветные фианиты', price:5900, badge:'', desc:'Цепочка с разноцветными бабочками: зелёной, синей и белой.', col:1 },
+    { id:'e-heart',     name:'Сердце',            kind:'earring',  metal:'silver', stone:'Фианит цвета шампань', price:3500, badge:'', desc:'Пусеты с крупным камнем-сердцем тёплого оттенка.' },
+    { id:'r-emerald',   name:'Изумрудная огранка', kind:'ring',    metal:'silver', stone:'Фианит изумрудной огранки, багеты', price:8500, badge:'', desc:'Прямоугольный камень с багетами по бокам. Строгое и очень эффектное.' },
+    { id:'pd-banana',   name:'Банан',             kind:'pendant',  metal:'gold',   stone:'Белые фианиты', price:4900, badge:'', desc:'Весёлая подвеска на цепочке. Цепочка входит в комплект.' },
+    { id:'n-rosinki',   name:'Росинки',           kind:'necklace', metal:'gold',   stone:'Фианиты огранки груша', price:6500, badge:'', desc:'Короткое колье с каплями. В слое с подвеской-овалом выглядит как сет.' },
+    { id:'e-three',     name:'Три бабочки',       kind:'earring',  metal:'silver', stone:'Паве из фианитов', price:4500, badge:'', desc:'Серьги-кластер из трёх ажурных бабочек.', col:1 },
+    { id:'hand-mirage', name:'Мираж',             kind:'hand',     metal:'silver', stone:'Фианиты огранки маркиз, каст', price:6500, badge:'', desc:'Хэнд-чейн с цветком из камней на запястье и цепочкой до пальца.' },
+    { id:'b-tennis',    name:'Маркиз',            kind:'bracelet', metal:'silver', stone:'Фианиты огранки маркиз', price:9900, old:12400, badge:'Скидка', desc:'Теннисный браслет из камней-маркизов. Сплошная полоса блеска.' },
+    { id:'e-blue',      name:'Голубая бабочка',   kind:'earring',  metal:'silver', stone:'Голубые фианиты огранки маркиз', price:3900, old:4900, badge:'Скидка', desc:'Пусеты-бабочки из четырёх нежно-голубых камней.', col:1 },
+    { id:'r-pear-halo', name:'Капля в ореоле',    kind:'ring',     metal:'silver', stone:'Фианит огранки груша в ореоле', price:7900, old:9500, badge:'Скидка', desc:'Камень-капля в ореоле из мелких фианитов на тонкой дорожке.' },
+    { id:'r-set',       name:'Груша',             kind:'ring',     metal:'two',    stone:'Фианит огранки груша, паве', price:9900, badge:'', desc:'Сет из двух колец: позолоченное с каплей и широкое в паве. Можно носить по отдельности.' },
+    { id:'b-bangle',    name:'Дорожка',           kind:'bracelet', metal:'gold',   stone:'Дорожка фианитов', price:7900, badge:'', desc:'Тонкий жёсткий браслет с камнями по всей длине. Есть в серебре и позолоте.' },
+    { id:'e-drops',     name:'Капли',             kind:'earring',  metal:'silver', stone:'Фианиты', price:2900, badge:'', desc:'Маленькие пусеты из двух камней на каждый день.' }
+  ];
+  PRODUCTS.forEach(function (p) { p.img = 'images/' + p.id + '.jpg'; });
+  var COLLECTION_IDS = ['e-butterfly', 'n-butterfly', 'n-marquise', 'b-moths'];
+  var LOOKS = [
+    { img:'look-18', title:'Слои золота', items:'Сет «Груша» и браслеты «Дорожка»', id:'r-set' },
+    { img:'look-10', title:'Три капли', items:'Кольца «Капля»', id:'r-pear' },
+    { img:'look-13', title:'На каждый день', items:'Браслет «Капли» и кольца', id:'b-cuff' },
+    { img:'look-6',  title:'Кофе в Париже', items:'Кольцо и браслет «Узел»', id:'r-knot' },
+    { img:'look-5',  title:'Вечер', items:'Колье «Капель» и кольцо «Изумрудная огранка»', id:'n-kapel' }
+  ];
+  var PAGE = 12;
+  var SPEC = { silver:'серебро 925', gold:'серебро с позолотой', two:'серебро, позолота' };
+
+  var favs = [];
+  try { favs = JSON.parse(localStorage.getItem('liora-fav') || '[]'); } catch (e) { favs = []; }
+  function saveFavs() { try { localStorage.setItem('liora-fav', JSON.stringify(favs)); } catch (e) {} }
+  var state = { cat:'all', metal:'all', q:'', sale:false, favOnly:false, all:false };
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function rub(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽'; }
+  function byId(id) { return PRODUCTS.filter(function (p) { return p.id === id; })[0]; }
+  function metalOf(p) { return p.metal === 'two' ? ['silver', 'gold'] : [p.metal]; }
+
+  function priceHtml(p, big) {
+    return '<div class="prices"' + (big ? ' style="font-size:26px"' : '') + '><span class="now' + (p.old ? ' sale' : '') + '">' + rub(p.price) + '</span>' +
+      (p.old ? '<span class="old">' + rub(p.old) + '</span>' : '') + '</div>';
+  }
+
+  function cardHtml(p, lazy) {
+    var badge = p.badge ? '<span class="badge' + (p.badge === 'Скидка' ? ' sale' : '') + '">' + esc(p.badge) + '</span>' : '';
+    var on = favs.indexOf(p.id) > -1;
+    return '<article class="card">' +
+      '<div class="thumb"><div class="ph"><img src="' + p.img + '" alt="' + esc(KIND[p.kind] + ' «' + p.name + '»') + '"' + (lazy ? ' loading="lazy"' : '') + '></div>' + badge +
+      '<button class="fav" type="button" data-fav="' + p.id + '" aria-pressed="' + on + '" aria-label="В избранное: ' + esc(p.name) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg></button>' +
+      '<button class="quick-btn" type="button" data-quick="' + p.id + '">Подробнее</button></div>' +
+      '<div><div class="card-name">' + esc(p.name) + '</div><div class="card-spec">' + KIND[p.kind] + ', ' + SPEC[p.metal] + '</div></div>' +
+      priceHtml(p) + '</article>';
+  }
+
+  function renderStatic() {
+    document.getElementById('cats').innerHTML = CATS.map(function (c) {
+      var n = PRODUCTS.filter(function (p) { return p.kind === c.id; }).length;
+      return '<a class="cat" href="#catalog" data-cat="' + c.id + '"><div class="cat-img"><img src="images/' + c.img + '.jpg" alt="" loading="lazy"></div><span>' + c.label + '<small>' + n + ' ' + plural(n) + '</small></span></a>';
+    }).join('');
+    document.getElementById('lookGrid').innerHTML = LOOKS.map(function (l) {
+      return '<button class="look" type="button" data-quick="' + l.id + '"><img src="images/' + l.img + '.jpg" alt="' + esc(l.items) + '" loading="lazy"><span><b>' + esc(l.title) + '</b>' + esc(l.items) + '</span></button>';
+    }).join('');
+  }
+  function plural(n) { var m = n % 10, h = n % 100; return (m === 1 && h !== 11) ? 'модель' : (m >= 2 && m <= 4 && (h < 12 || h > 14)) ? 'модели' : 'моделей'; }
+
+  function renderMetals() {
+    document.getElementById('metals').innerHTML = METALS.map(function (m) {
+      return '<button class="metal" type="button" data-metal-filter="' + m.id + '" aria-pressed="' + (state.metal === m.id) + '">' +
+        (m.dot ? '<i class="' + m.dot + '"></i>' : '') + m.label + '</button>';
+    }).join('');
+  }
+
+  function render() {
+    var q = state.q.trim().toLowerCase();
+    var list = PRODUCTS.filter(function (p) {
+      var hay = (p.name + ' ' + KIND[p.kind] + ' ' + p.stone + ' ' + p.desc).toLowerCase();
+      return (state.cat === 'all' || p.kind === state.cat) &&
+             (state.metal === 'all' || metalOf(p).indexOf(state.metal) > -1) &&
+             (!state.sale || p.old) &&
+             (!state.favOnly || favs.indexOf(p.id) > -1) &&
+             (!q || hay.indexOf(q) > -1);
+    });
+    var limited = !state.all && state.cat === 'all' && !q && !state.sale && !state.favOnly && list.length > PAGE;
+    var shown = limited ? list.slice(0, PAGE) : list;
+    document.getElementById('grid').innerHTML = shown.length
+      ? shown.map(function (p, i) { return cardHtml(p, i > 3); }).join('')
+      : '<p class="empty">' + (state.favOnly ? 'В избранном пока пусто. Нажмите на сердечко на карточке, чтобы сохранить украшение.' : 'Ничего не найдено. Измените запрос или выберите другую категорию.') + '</p>';
+    document.getElementById('showMoreWrap').hidden = !limited;
+    document.getElementById('catalogTitle').textContent =
+      state.favOnly ? 'Избранное' : state.sale ? 'Со скидкой' : q ? 'Результаты поиска' : (state.cat === 'all' && state.all ? 'Все украшения' : CAT_TITLE[state.cat]);
+    document.getElementById('catalogEyebrow').textContent = list.length + ' ' + plural(list.length);
+    document.getElementById('gridCollection').innerHTML = COLLECTION_IDS.map(function (id) { return cardHtml(byId(id), true); }).join('');
+    renderMetals();
+    Array.prototype.forEach.call(document.querySelectorAll('#catnav a'), function (a) {
+      a.setAttribute('aria-current', (!q && !state.sale && !state.favOnly && a.getAttribute('data-cat') === state.cat) ? 'true' : 'false');
+    });
+    var c = document.getElementById('favCount');
+    c.textContent = favs.length; c.hidden = favs.length === 0;
+  }
+
+  /* Окно изделия */
+  var dlg = document.getElementById('quick');
+  function openQuick(id) {
+    var p = byId(id);
+    var on = favs.indexOf(p.id) > -1;
+    document.getElementById('qBody').innerHTML =
+      '<div class="ph q-ph"><img src="' + p.img + '" alt="' + esc(KIND[p.kind] + ' «' + p.name + '»') + '"></div>' +
+      '<div class="q-info"><span class="eyebrow">' + KIND[p.kind] + '</span><h3>' + esc(p.name) + '</h3>' +
+      '<p class="desc">' + esc(p.desc) + '</p>' +
+      '<dl><dt>Металл</dt><dd>' + METAL_LABEL[p.metal] + '</dd>' +
+      '<dt>Вставка</dt><dd>' + esc(p.stone) + '</dd>' +
+      (p.kind === 'ring' ? '<dt>Размеры</dt><dd>15–19, <a href="#sizer" data-close style="border-bottom:1px solid">как узнать свой</a></dd>' : '') + '</dl>' +
+      priceHtml(p, true) +
+      '<div class="q-actions"><a class="btn btn-primary" href="#contacts" data-close>Заказать</a>' +
+      '<button class="btn" type="button" data-fav="' + p.id + '" aria-pressed="' + on + '">' + (on ? 'В избранном ♥' : 'В избранное') + '</button></div></div>';
+    if (dlg.showModal) { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
+  }
+  function closeQuick() { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); }
+  document.getElementById('qClose').addEventListener('click', closeQuick);
+  dlg.addEventListener('click', function (e) {
+    if (e.target === dlg || e.target.closest('[data-close]')) closeQuick();
+  });
+
+  function resetFilters() { state.q = ''; state.sale = false; state.favOnly = false; document.getElementById('search').value = ''; }
+  document.addEventListener('click', function (e) {
+    var q = e.target.closest('[data-quick]');
+    if (q) { openQuick(q.getAttribute('data-quick')); return; }
+    var fav = e.target.closest('[data-fav]');
+    if (fav) {
+      var id = fav.getAttribute('data-fav'), i = favs.indexOf(id);
+      if (i > -1) favs.splice(i, 1); else favs.push(id);
+      saveFavs(); render();
+      if (dlg.open) openQuick(id);
+      return;
+    }
+    if (e.target.closest('#favBtn')) {
+      resetFilters(); state.favOnly = true; state.cat = 'all'; render();
+      document.getElementById('catalog').scrollIntoView(); return;
+    }
+    if (e.target.closest('#showMore')) { state.all = true; render(); return; }
+    var mf = e.target.closest('[data-metal-filter]');
+    if (mf) { state.metal = mf.getAttribute('data-metal-filter'); render(); return; }
+    var sale = e.target.closest('[data-sale]');
+    if (sale) { resetFilters(); state.sale = true; state.cat = 'all'; render(); return; }
+    var dq = e.target.closest('[data-q]');
+    if (dq) { resetFilters(); state.cat = 'all'; state.q = dq.getAttribute('data-q'); document.getElementById('search').value = 'бабочки'; render(); return; }
+    var cat = e.target.closest('[data-cat]');
+    if (cat) { resetFilters(); state.cat = cat.getAttribute('data-cat'); render(); }
+  });
+  document.getElementById('search').addEventListener('input', function (e) {
+    state.q = e.target.value; state.sale = false; state.favOnly = false; render();
+  });
+  document.getElementById('search').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') document.getElementById('catalog').scrollIntoView();
+  });
+
+  /* Карусель */
+  var hero = document.getElementById('hero');
+  var slides = document.getElementById('slides'), n = slides.children.length, cur = 0, timer;
+  var dots = document.getElementById('dots');
+  for (var i = 0; i < n; i++) {
+    (function (k) {
+      var d = document.createElement('button');
+      d.type = 'button'; d.className = 'dot'; d.setAttribute('aria-label', 'Баннер ' + (k + 1));
+      d.addEventListener('click', function () { go(k); restart(); });
+      dots.appendChild(d);
+    })(i);
+  }
+  function go(k) {
+    cur = (k + n) % n;
+    slides.style.transform = 'translateX(' + (-100 * cur) + '%)';
+    hero.setAttribute('data-tone', slides.children[cur].getAttribute('data-tone'));
+    Array.prototype.forEach.call(dots.children, function (d, j) { d.setAttribute('aria-current', j === cur ? 'true' : 'false'); });
+  }
+  function restart() {
+    clearInterval(timer);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    timer = setInterval(function () { go(cur + 1); }, 7000);
+  }
+  document.getElementById('prev').addEventListener('click', function () { go(cur - 1); restart(); });
+  document.getElementById('next').addEventListener('click', function () { go(cur + 1); restart(); });
+  var tx = null;
+  slides.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive:true });
+  slides.addEventListener('touchend', function (e) {
+    if (tx === null) return; var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (Math.abs(dx) > 50) { go(cur + (dx < 0 ? 1 : -1)); restart(); }
+  });
+  go(0); restart();
+
+  /* Размер кольца: российский размер = внутренний диаметр в мм = обхват / π */
+  var girth = document.getElementById('girth'), sizeVal = document.getElementById('sizeVal'),
+      sizeMm = document.getElementById('sizeMm'), sizesEl = document.getElementById('sizes');
+  var SIZES = [15, 16, 17, 18, 19, 20, 21];
+  function fmt(x) { return String(x).replace('.', ','); }
+  function updateSize() {
+    var c = parseFloat(girth.value);
+    var s = Math.round((c / Math.PI) * 2) / 2;
+    sizeVal.innerHTML = fmt(s) + '<small>размер</small>';
+    sizeMm.textContent = fmt(c) + ' мм';
+    sizesEl.innerHTML = SIZES.map(function (v) {
+      var on = Math.abs(v - s) < 0.5;
+      return '<span class="size' + (on ? ' on' : '') + '">' + v + ' · ' + fmt((v * Math.PI).toFixed(1)) + ' мм</span>';
+    }).join('');
+  }
+  girth.addEventListener('input', updateSize);
+  updateSize();
+
+  document.getElementById('subForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    this.hidden = true;
+    document.getElementById('subThanks').hidden = false;
+  });
+
+  renderStatic();
+  render();
+})();
+</script>
+</body>
+</html>
