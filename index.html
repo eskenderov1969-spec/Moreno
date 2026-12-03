@@ -102,10 +102,19 @@ html:not(.js) .header-bar{position:static}
   .header-row{grid-template-columns:minmax(0,1fr) auto;padding-top:14px;padding-bottom:12px}
   .logo{grid-column:1;grid-row:1;justify-content:flex-start;padding-left:0;font-size:24px;letter-spacing:.24em}
   .is-scrolled .logo{font-size:22px}
-  .search input{width:72px}
+  .search input{width:56px}
   .tools{grid-column:2;grid-row:1}
   .mainnav{grid-column:1/-1;grid-row:2;gap:4px 18px;font-size:11px;letter-spacing:.12em}
   .catnav ul{justify-content:flex-start;gap:4px 26px}
+}
+
+@media (max-width:480px){
+  .logo{font-size:21px;letter-spacing:.16em;gap:8px}
+  .is-scrolled .logo{font-size:20px}
+  .logo svg{width:18px;height:18px}
+  .search input{width:44px}
+  .icon-btn{width:38px}
+  .tools{gap:2px}
 }
 
 /* Баннеры */
@@ -376,6 +385,69 @@ dialog[open]::backdrop{animation:fade .6s ease}
   .btn{padding:17px 30px}
 }
 
+/* Корзина */
+html.lock,html.lock body{overflow:hidden}
+.drawer-overlay{position:fixed;inset:0;z-index:60;background:rgba(7,43,38,.55);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);opacity:0;visibility:hidden;transition:opacity .6s,visibility 0s .6s}
+.drawer-overlay.open{opacity:1;visibility:visible;transition:opacity .6s}
+.drawer{position:fixed;top:0;right:0;bottom:0;z-index:61;width:min(480px,100vw);background:var(--paper);display:flex;flex-direction:column;transform:translateX(100%);visibility:hidden;box-shadow:-30px 0 60px -30px rgba(0,0,0,.4);transition:transform .7s var(--ease),visibility 0s .7s}
+.drawer.open{transform:none;visibility:visible;transition:transform .7s var(--ease)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:20px 28px;border-bottom:1px solid var(--line)}
+.drawer-head h3{font-size:36px}
+.drawer-x{width:44px;height:44px;border:0;border-radius:50%;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .5s var(--ease)}
+.drawer-x:hover{transform:rotate(90deg)}
+.drawer-x svg{width:20px;height:20px}
+.drawer-body{flex:1;overflow:auto;padding:8px 28px 36px}
+.cart-empty,.cart-done{padding:48px 0;display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.cart-empty[hidden],.cart-done[hidden]{display:none}
+.cart-empty p,.cart-done p{color:var(--muted);font-weight:300;line-height:1.7}
+.cart-done h3{font-size:40px}
+.ci-list{list-style:none;margin:0;padding:0}
+.ci{display:grid;grid-template-columns:76px 1fr auto;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.ci img{width:76px;aspect-ratio:4/5;object-fit:cover;background:var(--stone)}
+.ci-info b{display:block;font-family:var(--display);font-weight:500;font-size:23px;line-height:1.1}
+.ci-info > span{display:block;font-size:13px;color:var(--muted);font-weight:300;margin:4px 0 12px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line)}
+.qty button{width:34px;height:34px;border:0;background:none;cursor:pointer;font-size:17px;transition:background .3s}
+.qty button:hover{background:var(--stone)}
+.qty span{min-width:30px;text-align:center;font-size:14px;font-variant-numeric:tabular-nums}
+.ci-side{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.ci-price{font-size:16px;letter-spacing:.03em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ci-rm{border:0;background:none;padding:0;font-size:12px;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px;transition:color .3s}
+.ci-rm:hover{color:var(--sale)}
+.cart-sum{padding:24px 0 6px}
+.cart-sum .row{display:flex;justify-content:space-between;align-items:baseline}
+.cart-sum .row span{font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.cart-sum .row b{font-family:var(--display);font-weight:500;font-size:36px;font-variant-numeric:tabular-nums}
+.cart-sum p{font-size:13px;color:var(--muted);margin-top:4px;font-weight:300}
+#orderForm{display:flex;flex-direction:column;gap:20px;margin-top:24px;padding-top:28px;border-top:1px solid var(--ink)}
+.fld{display:flex;flex-direction:column;gap:4px}
+.fld > span,.seg legend{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.fld input,.fld textarea{border:0;border-bottom:1px solid #C9BFB0;border-radius:0;background:transparent;padding:8px 0;font-size:16px;outline:none;resize:vertical;transition:border-color .4s}
+.fld input:focus,.fld textarea:focus{border-color:var(--ink)}
+.fld[hidden]{display:none}
+.seg{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.seg legend{padding:0;margin-bottom:10px;width:100%}
+.seg label{flex:1 1 140px;position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label span{display:block;text-align:center;border:1px solid var(--line);padding:13px 10px;font-size:13px;cursor:pointer;transition:background .4s,color .4s,border-color .4s}
+.seg label:hover span{border-color:var(--ink)}
+.seg input:checked + span{background:var(--ink);border-color:var(--ink);color:#fff}
+.seg input:focus-visible + span{outline:2px solid var(--emerald);outline-offset:2px}
+.drawer .consent{color:var(--muted)}
+#orderForm .btn{width:100%}
+.form-note{font-size:12.5px;color:var(--muted);font-weight:300;line-height:1.65}
+.q-size{display:flex;flex-direction:column;gap:6px}
+.q-size span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.q-size select{appearance:none;-webkit-appearance:none;border:1px solid var(--line);background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%2317140F' stroke-width='1.4'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center;padding:11px 40px 11px 14px;font-size:15px;min-width:140px;cursor:pointer;border-radius:0}
+.icon-btn.bump{animation:bump .7s var(--ease)}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.28)}100%{transform:scale(1)}}
+@media (max-width:720px){
+  .drawer-head{padding:14px 20px}
+  .drawer-body{padding:4px 20px 32px}
+  .ci{grid-template-columns:64px 1fr auto;gap:12px}
+  .ci img{width:64px}
+}
+
 /* Анимация появления блоков при прокрутке (включается только при работающем JS) */
 .js .reveal{opacity:0;transform:translateY(34px);transition:opacity 1.1s var(--ease),transform 1.25s var(--ease)}
 .js .reveal.in{opacity:1;transform:none}
@@ -415,8 +487,6 @@ dialog[open]::backdrop{animation:fade .6s ease}
   <div class="wrap header-row">
     <nav class="mainnav" aria-label="Основное меню">
       <a href="#catalog" data-cat="all">Каталог</a>
-      <a href="#collection">Бабочки</a>
-      <a href="#wedding">Помолвка</a>
       <a class="sale" href="#offers">Скидки</a>
     </nav>
     <a class="logo" href="#top" aria-label="Moreno, на главную"><svg aria-hidden="true"><use href="#i-mark"/></svg>MORENO</a>
@@ -429,6 +499,10 @@ dialog[open]::backdrop{animation:fade .6s ease}
       <button class="icon-btn" type="button" id="favBtn" aria-label="Избранное">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><use href="#i-heart"/></svg>
         <span class="count" id="favCount" hidden>0</span>
+      </button>
+      <button class="icon-btn" type="button" id="cartBtn" aria-label="Корзина">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="count" id="cartCount" hidden>0</span>
       </button>
     </div>
   </div>
@@ -657,6 +731,48 @@ dialog[open]::backdrop{animation:fade .6s ease}
   <div class="q-body" id="qBody"></div>
 </dialog>
 
+<div class="drawer-overlay" id="cartOverlay"></div>
+<aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-label="Корзина" aria-hidden="true">
+  <div class="drawer-head">
+    <h3>Корзина</h3>
+    <button class="drawer-x" type="button" id="cartClose" aria-label="Закрыть корзину"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+  <div class="drawer-body">
+    <div id="cartEmpty" class="cart-empty">
+      <p>В корзине пока пусто. Выберите украшение в каталоге, и оно появится здесь.</p>
+      <a class="btn" href="#catalog" data-close-cart>Перейти в каталог</a>
+    </div>
+    <div id="cartFull" hidden>
+      <ul class="ci-list" id="ciList"></ul>
+      <div class="cart-sum">
+        <div class="row"><span>Итого</span><b id="cartSum"></b></div>
+        <p id="cartShip"></p>
+      </div>
+      <form id="orderForm">
+        <span class="eyebrow">Оформление заказа</span>
+        <label class="fld"><span>Ваше имя</span><input name="name" required autocomplete="name"></label>
+        <label class="fld"><span>Телефон</span><input name="phone" type="tel" required autocomplete="tel" placeholder="+7" pattern="[0-9+ \(\)\-]{10,}" title="Номер телефона, не меньше 10 цифр"></label>
+        <fieldset class="seg">
+          <legend>Получение</legend>
+          <label><input type="radio" name="ship" value="delivery" checked><span>Доставка</span></label>
+          <label><input type="radio" name="ship" value="pickup"><span>Самовывоз, Махачкала</span></label>
+        </fieldset>
+        <label class="fld" id="addrFld"><span>Город и адрес доставки</span><textarea name="addr" rows="2" required autocomplete="street-address"></textarea></label>
+        <label class="fld"><span>Комментарий (необязательно)</span><textarea name="note" rows="2"></textarea></label>
+        <label class="consent"><input type="checkbox" name="consent" required> Согласен на обработку персональных данных</label>
+        <button class="btn btn-primary" type="submit">Отправить заказ в WhatsApp</button>
+        <p class="form-note">Откроется WhatsApp с готовым сообщением, останется нажать «Отправить». Мы подтвердим заказ, наличие и размер, и согласуем оплату и доставку.</p>
+      </form>
+    </div>
+    <div id="cartDone" class="cart-done" hidden>
+      <h3>Заказ почти у нас</h3>
+      <p>Мы открыли WhatsApp с вашим заказом. Нажмите в нём «Отправить», и мы свяжемся с вами для подтверждения. Если WhatsApp не открылся, нажмите кнопку ниже.</p>
+      <a class="btn btn-primary" id="waAgain" href="#" target="_blank" rel="noopener">Открыть WhatsApp ещё раз</a>
+      <button class="more" type="button" data-close-cart>Продолжить покупки</button>
+    </div>
+  </div>
+</aside>
+
 <footer class="footer" id="contacts">
   <div class="wrap">
     <div class="footer-top">
@@ -746,6 +862,7 @@ dialog[open]::backdrop{animation:fade .6s ease}
     { img:'look-5',  title:'Вечер', items:'Колье «Капель» и кольцо «Изумрудная огранка»', id:'n-kapel' }
   ];
   var PAGE = 12;
+  var SIZE_OPTS = [15,15.5,16,16.5,17,17.5,18,18.5,19].map(function (s) { return '<option value="' + s + '"' + (s === 17 ? ' selected' : '') + '>' + String(s).replace('.', ',') + '</option>'; }).join('');
   var SPEC = { silver:'серебро 925', gold:'серебро с позолотой', two:'серебро, позолота' };
 
   var favs = [];
@@ -837,8 +954,9 @@ dialog[open]::backdrop{animation:fade .6s ease}
       '<dl><dt>Металл</dt><dd>' + METAL_LABEL[p.metal] + '</dd>' +
       '<dt>Вставка</dt><dd>' + esc(p.stone) + '</dd>' +
       (p.kind === 'ring' ? '<dt>Размеры</dt><dd>15–19, <a href="#sizer" data-close style="border-bottom:1px solid">как узнать свой</a></dd>' : '') + '</dl>' +
+      (p.kind === 'ring' ? '<label class="q-size"><span>Размер</span><select id="qSize">' + SIZE_OPTS + '</select></label>' : '') +
       priceHtml(p, true) +
-      '<div class="q-actions"><a class="btn btn-primary" href="#contacts" data-close>Заказать</a>' +
+      '<div class="q-actions"><button class="btn btn-primary" type="button" data-add="' + p.id + '">В корзину</button>' +
       '<button class="btn" type="button" data-fav="' + p.id + '" aria-pressed="' + on + '">' + (on ? 'В избранном ♥' : 'В избранное') + '</button></div></div>';
     if (dlg.showModal) { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
   }
@@ -1044,6 +1162,111 @@ dialog[open]::backdrop{animation:fade .6s ease}
       io.observe(el);
     });
   };
+
+  /* Корзина и заказ. Заказ уходит сообщением в WhatsApp на номер ORDER_PHONE (цифры, без «+») */
+  var ORDER_PHONE = '79964208828';
+  var FREE_FROM = 10000;
+  var cart = [];
+  try { cart = JSON.parse(localStorage.getItem('moreno-cart') || '[]'); } catch (e) { cart = []; }
+  cart = cart.filter(function (it) { return it && byId(it.id) && it.qty > 0; });
+  function saveCart() { try { localStorage.setItem('moreno-cart', JSON.stringify(cart)); } catch (e) {} }
+  function cartTotal() { return cart.reduce(function (s, it) { return s + byId(it.id).price * it.qty; }, 0); }
+  function cartCount() { return cart.reduce(function (s, it) { return s + it.qty; }, 0); }
+  var cartEl = document.getElementById('cart'), cartOv = document.getElementById('cartOverlay'), cartBtn = document.getElementById('cartBtn');
+  var orderForm = document.getElementById('orderForm'), addrFld = document.getElementById('addrFld');
+  var view = 'cart';
+
+  function updateBadge(bump) {
+    var c = document.getElementById('cartCount'), n = cartCount();
+    c.textContent = n; c.hidden = n === 0;
+    if (bump) { cartBtn.classList.remove('bump'); void cartBtn.offsetWidth; cartBtn.classList.add('bump'); }
+  }
+  function renderCart() {
+    var empty = document.getElementById('cartEmpty'), full = document.getElementById('cartFull'), done = document.getElementById('cartDone');
+    empty.hidden = !(view === 'cart' && !cart.length);
+    full.hidden = !(view === 'cart' && cart.length);
+    done.hidden = view !== 'done';
+    if (view !== 'cart' || !cart.length) return;
+    document.getElementById('ciList').innerHTML = cart.map(function (it, i) {
+      var p = byId(it.id);
+      return '<li class="ci"><img src="' + p.img + '" alt="">' +
+        '<div class="ci-info"><b>' + esc(p.name) + '</b><span>' + KIND[p.kind] + (it.size ? ', размер ' + String(it.size).replace('.', ',') : '') + '</span>' +
+        '<div class="qty"><button type="button" data-qty="' + i + '" data-d="-1" aria-label="Меньше">−</button><span>' + it.qty + '</span><button type="button" data-qty="' + i + '" data-d="1" aria-label="Больше">+</button></div></div>' +
+        '<div class="ci-side"><span class="ci-price">' + rub(p.price * it.qty) + '</span><button class="ci-rm" type="button" data-rm="' + i + '">Удалить</button></div></li>';
+    }).join('');
+    var t = cartTotal();
+    document.getElementById('cartSum').textContent = rub(t);
+    document.getElementById('cartShip').textContent = t >= FREE_FROM ? 'Доставка по России бесплатно' : 'До бесплатной доставки осталось ' + rub(FREE_FROM - t);
+  }
+  function openCart(resetView) {
+    if (resetView !== false) view = 'cart';
+    renderCart();
+    cartEl.classList.add('open'); cartOv.classList.add('open');
+    cartEl.setAttribute('aria-hidden', 'false');
+    document.documentElement.classList.add('lock');
+    setTimeout(function () { document.getElementById('cartClose').focus(); }, 50);
+  }
+  function closeCart() {
+    if (!cartEl.classList.contains('open')) return;
+    cartEl.classList.remove('open'); cartOv.classList.remove('open');
+    cartEl.setAttribute('aria-hidden', 'true');
+    document.documentElement.classList.remove('lock');
+    cartBtn.focus({ preventScroll:true });
+  }
+  function addToCart(id, size) {
+    var f = cart.filter(function (it) { return it.id === id && (it.size || null) === (size || null); })[0];
+    if (f) f.qty = Math.min(10, f.qty + 1); else cart.push({ id:id, size:size || null, qty:1 });
+    saveCart(); updateBadge(true); openCart();
+  }
+  cartBtn.addEventListener('click', function () { openCart(); });
+  cartOv.addEventListener('click', closeCart);
+  document.getElementById('cartClose').addEventListener('click', closeCart);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeCart(); });
+  document.addEventListener('click', function (e) {
+    var add = e.target.closest('[data-add]');
+    if (add) {
+      var sel = document.getElementById('qSize');
+      closeQuick();
+      addToCart(add.getAttribute('data-add'), sel ? parseFloat(sel.value) : null);
+      return;
+    }
+    var q = e.target.closest('[data-qty]');
+    if (q) {
+      var it = cart[+q.getAttribute('data-qty')];
+      it.qty = Math.max(1, Math.min(10, it.qty + (+q.getAttribute('data-d'))));
+      saveCart(); updateBadge(); renderCart(); return;
+    }
+    var rm = e.target.closest('[data-rm]');
+    if (rm) { cart.splice(+rm.getAttribute('data-rm'), 1); saveCart(); updateBadge(); renderCart(); return; }
+    if (e.target.closest('[data-close-cart]')) closeCart();
+  });
+  Array.prototype.forEach.call(orderForm.querySelectorAll('[name="ship"]'), function (r) {
+    r.addEventListener('change', function () {
+      var del = orderForm.elements.ship.value === 'delivery';
+      addrFld.hidden = !del; orderForm.elements.addr.required = del;
+    });
+  });
+  orderForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!cart.length) return;
+    var f = orderForm.elements, del = f.ship.value === 'delivery';
+    var lines = cart.map(function (it, i) {
+      var p = byId(it.id);
+      return (i + 1) + '. ' + KIND[p.kind] + ' «' + p.name + '»' + (it.size ? ', размер ' + String(it.size).replace('.', ',') : '') + ' — ' + it.qty + ' × ' + rub(p.price) + ' = ' + rub(p.price * it.qty);
+    });
+    var t = cartTotal();
+    var text = 'Здравствуйте! Хочу оформить заказ на сайте Moreno:\n\n' + lines.join('\n') + '\n\nИтого: ' + rub(t) + (t >= FREE_FROM ? ' (доставка бесплатно)' : '') +
+      '\n\nИмя: ' + f.name.value.trim() + '\nТелефон: ' + f.phone.value.trim() +
+      '\nПолучение: ' + (del ? 'доставка, ' + f.addr.value.trim() : 'самовывоз, Махачкала') +
+      (f.note.value.trim() ? '\nКомментарий: ' + f.note.value.trim() : '');
+    var url = 'https://wa.me/' + ORDER_PHONE + '?text=' + encodeURIComponent(text);
+    document.getElementById('waAgain').href = url;
+    cart = []; saveCart(); updateBadge();
+    view = 'done'; renderCart();
+    orderForm.reset(); addrFld.hidden = false; f.addr.required = true;
+    window.open(url, '_blank');
+  });
+  updateBadge();
 
   renderStatic();
   render();
